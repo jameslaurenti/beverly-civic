@@ -1,13 +1,15 @@
 # Beverly Civic Assistant
 
-An AI-powered tool that lets Beverly, MA residents chat with their city's public record.
+> **Archived.** This was an early experiment from spring 2026, and the live demo is no longer
+> running. My civic work for Beverly continues in the
+> [Beverly Meeting Digest](https://jameslaurenti.com/beverly), a weekly, neutral summary of what
+> the city's boards discussed and decided.
 
-Beverly's civic information is scattered across an outdated city website — meeting agendas buried
-in PDFs, budget data that requires knowing where to look, news that's hard to search. This tool
-scrapes, indexes, and surfaces that information through a conversational interface.
+An AI-powered tool that let Beverly, MA residents chat with their city's public record.
 
-**Live demo:** [beverly-civic.onrender.com](https://beverly-civic.onrender.com) *(first load may
-take ~30s due to Render cold start)*
+Beverly's civic information was spread across the city's website, with meeting agendas inside
+PDFs, budget data that took knowing where to look, and news that was hard to search. This tool
+scraped, indexed, and surfaced that information through a conversational interface.
 
 ## What it knows
 
